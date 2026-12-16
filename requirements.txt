@@ -1,0 +1,10 @@
+PyQt6>=6.7.0
+openpyxl>=3.1.5
+python-docx>=1.1.0
+reportlab>=4.2.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+pytest>=8.0.0
+hypothesis>=6.100.0
+num2words>=0.5.13
+PyInstaller>=6.0.0
